@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+xgboost
+pandas
+numpy
+scikit-learn
+joblib
+streamlit
+plotly
+pydantic
+python-multipart
+httpx
+requests
